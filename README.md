@@ -15,19 +15,17 @@ Miso는 Windows에서 프록시 프로필을 관리하고, DNS 연결 상태를 
 Miso를 사용해 주셔서 감사합니다. 앞으로도 예쁘고 편리한 프로그램으로 발전시켜 나가겠습니다. 🌸
 
 > [!IMPORTANT]
-> ### ⚠️ 중요 안내 · IMPORTANT NOTICE · ÖNEMLİ UYARI
+> ### ⚠️ 중요 안내 및 사용 책임
 >
-> **한국어**
+> 이 공개 소스 프로젝트는 소프트웨어 개발, 교육, 연구, 정보 공유 및 프로그래밍 학습을 목적으로 제작하고 수정했습니다.
 >
-> 이 프로젝트는 오픈 소스 소프트웨어 개발, 교육, 연구, 정보 공유 및 프로그래밍 학습을 목적으로 제작 및 수정되었습니다. 프로그램을 사용할지 여부와 사용 방식은 전적으로 사용자의 선택입니다. 사용자는 거주 지역의 법률, 네트워크 정책 및 관련 서비스 약관을 준수해야 합니다. 프로그램 사용으로 발생하는 행위에 대한 책임은 사용자에게 있습니다.
+> 프로그램의 사용 여부와 사용 방식은 전적으로 사용자의 선택입니다.
 >
-> **Türkçe**
+> 사용자는 거주 지역의 법률, 네트워크 정책 및 관련 서비스 이용 약관을 준수해야 합니다.
 >
-> Bu açık kaynak proje; yazılım geliştirme, eğitim, araştırma, bilgi paylaşımı ve kodlama öğrenimi amacıyla hazırlanmış ve düzenlenmiştir. Uygulamayı kullanmak veya kullanmamak, kullanım biçimini belirlemek tamamen kullanıcının tercihidir. Kullanıcı, bulunduğu yerdeki yasalara, ağ politikalarına ve ilgili hizmet koşullarına uymakla sorumludur. Uygulamanın kullanımından doğan eylemler kullanıcının sorumluluğundadır.
+> 프로그램 사용으로 인해 발생하는 행위와 그 결과에 대한 책임은 사용자에게 있습니다.
 >
-> **English**
->
-> This open-source project has been created and modified for software development, education, research, information sharing, and programming education. Whether and how to use the application is entirely the user's choice. Users are responsible for complying with applicable laws, network policies, and relevant service terms. Users are responsible for their own actions when using the application.
+> 프로그램은 어떠한 보안 위협에도 완벽한 보호를 보장하지 않으며, 관련 법률에 따라 배제할 수 없는 개발자의 책임은 이 안내로 제한되지 않습니다.
 
 ## 주요 기능
 
@@ -41,27 +39,27 @@ Miso를 사용해 주셔서 감사합니다. 앞으로도 예쁘고 편리한 �
 
 ## 화면 미리보기
 
-### 개요 (Overview)
+### 개요
 
 ![Miso Korean Overview](Miso-UI-Screenshots/Korean/01_Overview.png)
 
-### 통계 (Statistics)
+### 통계
 
 ![Miso Korean Statistics](Miso-UI-Screenshots/Korean/02_Statistics.png)
 
-### 설정 (Settings)
+### 설정
 
 ![Miso Korean Settings](Miso-UI-Screenshots/Korean/03_Settings.png)
 
-### 프록시 (Proxy)
+### 프록시
 
 ![Miso Korean Proxy](Miso-UI-Screenshots/Korean/04_Proxy.png)
 
 ## 업데이트
 
-Miso는 실행 시 GitHub Releases에 공개된 최신 버전을 확인합니다.
+Miso는 실행할 때 GitHub Releases에 공개된 최신 버전을 확인합니다.
 
-새 버전이 발견되면 변경 사항과 버전 정보를 표시하고, 사용자가 직접 업데이트 여부를 선택할 수 있습니다.
+새 버전이 발견되면 버전 정보와 변경 사항을 표시하고, 사용자가 직접 업데이트 여부를 선택할 수 있습니다.
 
 업데이트 파일은 제공되는 검증 절차를 거친 후 사용자의 동의에 따라 처리됩니다.
 
@@ -73,7 +71,7 @@ Miso는 실행 시 GitHub Releases에 공개된 최신 버전을 확인합니다
 
 ### 보안 및 백신 프로그램
 
-Miso는 파일 무결성 및 업데이트 검증을 고려하여 개발되었습니다. 그러나 모든 보안 위협을 완벽하게 차단한다고 보장할 수는 없습니다.
+Miso는 파일 무결성과 업데이트 검증을 고려하여 개발되었습니다. 그러나 어떠한 소프트웨어도 모든 보안 위협으로부터 완벽한 보호를 보장할 수는 없습니다.
 
 백신 프로그램에서 경고가 표시되면 해당 파일의 출처와 무결성을 확인하세요. 경고를 무시하거나 백신 프로그램을 비활성화하지 마세요.
 
@@ -81,13 +79,13 @@ Miso는 파일 무결성 및 업데이트 검증을 고려하여 개발되었습
 
 Miso의 프록시 및 네트워크 관련 기능은 인터넷 연결에 영향을 줄 수 있습니다.
 
-네트워크 설정을 변경하기 전에 현재 설정을 확인하고, 복구 모드를 사용할 때는 초기화되는 항목을 주의 깊게 확인하세요.
+네트워크 설정을 변경하기 전에 현재 설정을 확인하고, 복구 모드를 사용할 때는 초기화되는 항목을 주의 깊게 살펴보세요.
 
 ### 개인정보 보호
 
-Miso를 사용할 때는 네트워크 연결과 애플리케이션 기능을 통해 처리되는 정보를 고려하세요.
+Miso를 사용할 때는 네트워크 연결 및 애플리케이션 기능을 통해 처리되는 정보를 고려해야 합니다.
 
-개인정보 및 네트워크 정보의 처리와 관련하여 해당 지역의 법률과 서비스 약관을 준수해야 합니다.
+개인정보와 네트워크 정보의 처리에 관해서는 관련 법률과 서비스 이용 약관을 준수하세요.
 
 ### 업데이트
 
@@ -105,20 +103,22 @@ Miso를 사용할 때는 네트워크 연결과 애플리케이션 기능을 통
 
 프로그램은 **있는 그대로(AS IS)** 제공되며, 중단 없는 작동이나 특정 결과 또는 모든 환경과의 호환성을 보장하지 않습니다.
 
-관련 법률이 허용하는 범위에서 개발자는 프로그램의 사용 또는 사용 불가로 인해 발생하는 손실과 문제에 대해 책임을 지지 않습니다. 단, 법률상 배제할 수 없는 권리와 책임은 이 안내의 적용을 받지 않습니다.
+관련 법률이 허용하는 범위에서 개발자는 프로그램의 사용 또는 사용 불가로 인해 발생하는 손실과 문제에 대해 책임을 지지 않습니다.
+
+단, 법률상 배제할 수 없는 권리와 책임은 이 안내로 제한되지 않습니다.
 
 ---
 
 <details>
 <summary>🇹🇷 Türkçe</summary>
 
-## Miso Network Utility
+# Miso Network Utility
 
 Merhaba! Kore'yi gerçekten seviyorum. 🇰🇷
 
 Kore'nin güzel dilinden ve kültüründen aldığım ilhamı, Windows'ta da keyifle kullanılabilecek küçük ve kullanışlı bir araca dönüştürmek istedim. **Miso** böyle ortaya çıktı.
 
-Miso; Windows üzerinde proxy profillerini yönetmeye, DNS bağlantısını kontrol etmeye ve Miso'nun yönettiği ağ ayarlarını düzenlemeye yardımcı olan bir uygulamadır.
+Miso; Windows üzerinde vekil bağlantı profillerini yönetmeye, DNS bağlantısını kontrol etmeye ve Miso'nun yönettiği ağ ayarlarını düzenlemeye yardımcı olan bir uygulamadır.
 
 Amacımız, gereksiz karmaşa yaratmadan ihtiyaç duyulan araçları kolayca sunmak.
 
@@ -128,37 +128,37 @@ Elbette hiçbir yazılım için mutlak güvenlik garantisi verilemez. Miso'yu s�
 
 Miso'yu kullandığınız için teşekkürler! 🌸
 
-### Özellikler
+## Özellikler
 
-- Proxy profillerini yönetme
-- DNS bağlantı ve yanıt süresi kontrolleri
+- Vekil bağlantı profillerini yönetme
+- DNS bağlantı durumu ve yanıt süresi kontrolleri
 - Miso'nun yönettiği ayarlar için Onarım Modu
 - Windows bölgesine göre Türkçe, Korece veya İngilizce arayüz
 - Windows 10 ve Windows 11 desteği
-- GitHub Releases üzerinden sürüm kontrolü
+- GitHub Sürümleri üzerinden yeni sürüm kontrolü
 - Dosya bütünlüğü ve güncelleme doğrulaması
 
-### Ekran Görüntüleri
+## Ekran Görüntüleri
 
-#### Genel Bakış
+### Genel Bakış
 
 ![Miso Turkish Overview](Miso-UI-Screenshots/Turkish/01_Overview.png)
 
-#### İstatistikler
+### İstatistikler
 
 ![Miso Turkish Statistics](Miso-UI-Screenshots/Turkish/02_Statistics.png)
 
-#### Ayarlar
+### Ayarlar
 
 ![Miso Turkish Settings](Miso-UI-Screenshots/Turkish/03_Settings.png)
 
-#### Proxy
+### Vekil Bağlantısı
 
 ![Miso Turkish Proxy](Miso-UI-Screenshots/Turkish/04_Proxy.png)
 
-### Güncellemeler ve Sürümler
+## Güncellemeler ve Sürümler
 
-Miso, açılış sırasında GitHub Releases üzerinden en son sürümü kontrol eder.
+Miso, açılış sırasında GitHub Sürümleri üzerinden en son sürümü kontrol eder.
 
 Yeni bir sürüm bulunduğunda sürüm bilgileri ve değişiklik notları gösterilir. Güncelleme işlemi kullanıcının onayıyla başlatılır.
 
@@ -166,39 +166,45 @@ Yeni bir sürüm bulunduğunda sürüm bilgileri ve değişiklik notları göste
 
 **[Tüm sürümleri görüntüle](https://github.com/merhabalarrdev/Miso-Network-Utility/releases)**
 
-### Önemli Uyarılar ve Güvenlik Bilgilendirmesi
+## Güvenlik ve Kullanım Bilgilendirmesi
 
-**Güvenlik ve Antivirüs**
+### Güvenlik ve Antivirüs
 
 Miso, dosya bütünlüğü ve güncelleme doğrulaması dikkate alınarak geliştirilmiştir. Ancak hiçbir yazılım tüm güvenlik tehditlerine karşı mutlak koruma garantisi veremez.
 
 Antivirüs programınız bir uyarı gösterirse dosyanın kaynağını ve bütünlüğünü kontrol edin. Uyarıyı görmezden gelmeyin veya antivirüs programınızı devre dışı bırakmayın.
 
-**Ağ Ayarları**
+### Ağ Ayarları
 
-Miso'nun proxy ve ağ özellikleri internet bağlantınızı etkileyebilir.
+Miso'nun vekil bağlantı ve ağ özellikleri internet bağlantınızı etkileyebilir.
 
 Ağ ayarlarını değiştirmeden önce mevcut yapılandırmanızı kontrol edin. Onarım Modu'nu kullanırken hangi ayarların sıfırlanacağını dikkatlice inceleyin.
 
-**Gizlilik**
+### Gizlilik
 
 Miso kullanılırken ağ bağlantıları ve uygulama işlevleri kapsamında işlenen bilgileri göz önünde bulundurun.
 
 Kişisel verilerin ve ağ bilgilerinin işlenmesi konusunda yürürlükteki mevzuata ve ilgili hizmet koşullarına uyun.
 
-**Uygulamayı Kaldırma**
+### Güncellemeler
+
+Yalnızca resmi GitHub deposunda yayımlanan sürümleri kullanın.
+
+İndirdiğiniz dosyaların kaynağını ve bütünlüğünü doğrulamadan çalıştırmayın.
+
+### Uygulamayı Kaldırma
 
 Uygulamayı kaldırırken Miso'nun kendi kaldırma aracını kullanın.
 
 Kaldırma işleminden sonra Miso tarafından yönetilen ayarların temizlendiğini ve ağ yapılandırmanızın beklediğiniz durumda olduğunu kontrol edin.
 
-### Eğitim ve Araştırma Amacı
+## Eğitim ve Araştırma Amacı
 
-Bu uygulama; açık kaynak kodlarının incelenmesi, bilgi paylaşımı, araştırma ve kodlama eğitimi amaçları doğrultusunda hazırlanmış ve düzenlenmiştir.
+Bu açık kaynak proje; yazılım geliştirme, eğitim, araştırma, bilgi paylaşımı ve kodlama öğrenimi amacıyla hazırlanmış ve düzenlenmiştir.
 
-Uygulamayı bu amaçlar ve koşullar altında kullanmak veya kullanmamak tamamen kullanıcının kendi tercihidir.
+Uygulamayı kullanmak veya kullanmamak, kullanım biçimini belirlemek tamamen kullanıcının kendi tercihidir.
 
-### Sorumluluk ve Kullanım Koşulları
+## Önemli Uyarı ve Sorumluluk Koşulları
 
 Bu uygulamanın kullanımından doğan eylemlerden ve uygulamanın kullanım biçiminden kullanıcı sorumludur.
 
@@ -217,7 +223,7 @@ Bu açıklama, kanunen hariç tutulamayacak hak ve sorumlulukları ortadan kald�
 <details>
 <summary>🇬🇧 English</summary>
 
-## Miso Network Utility
+# Miso Network Utility
 
 Hello! I genuinely love Korea. 🇰🇷
 
@@ -233,35 +239,35 @@ Of course, no software can be guaranteed to be completely secure. Miso is an ong
 
 Thank you for using Miso! 🌸
 
-### Features
+## Features
 
 - Proxy profile management
 - DNS connectivity and response-time checks
 - Repair Mode for settings managed by Miso
 - Turkish, Korean, or English interface based on the Windows region
 - Windows 10 and Windows 11 support
-- Version checks through GitHub Releases
+- New version checks through GitHub Releases
 - File integrity and update verification
 
-### Screenshots
+## Screenshots
 
-#### Overview
+### Overview
 
 ![Miso English Overview](Miso-UI-Screenshots/English/01_Overview.png)
 
-#### Statistics
+### Statistics
 
 ![Miso English Statistics](Miso-UI-Screenshots/English/02_Statistics.png)
 
-#### Settings
+### Settings
 
 ![Miso English Settings](Miso-UI-Screenshots/English/03_Settings.png)
 
-#### Proxy
+### Proxy
 
 ![Miso English Proxy](Miso-UI-Screenshots/English/04_Proxy.png)
 
-### Updates and Releases
+## Updates and Releases
 
 Miso checks GitHub Releases for the latest available version when it starts.
 
@@ -271,39 +277,45 @@ When a newer version is found, the application displays the version details and 
 
 **[Browse all releases](https://github.com/merhabalarrdev/Miso-Network-Utility/releases)**
 
-### Important Notices and Security Information
+## Security and Usage Information
 
-**Security and Antivirus**
+### Security and Antivirus
 
 Miso is developed with file integrity and update verification in mind. However, no software can guarantee complete protection against all security threats.
 
 If your antivirus software displays a warning, check the file's source and integrity. Do not ignore the warning or disable your antivirus software.
 
-**Network Settings**
+### Network Settings
 
 Miso's proxy and network features may affect your internet connection.
 
 Review your current configuration before making changes. Before using Repair Mode, carefully check which settings will be reset.
 
-**Privacy**
+### Privacy
 
 Please consider the information processed through network connections and application functionality when using Miso.
 
 Follow applicable privacy laws and the terms of relevant services when handling personal or network information.
 
-**Uninstallation**
+### Updates
+
+Only use releases published through the official GitHub repository.
+
+Do not run downloaded files before verifying their source and integrity.
+
+### Uninstallation
 
 Use Miso's own uninstaller when removing the application.
 
 After uninstallation, check that settings managed by Miso have been cleaned up and that your network configuration is in the expected state.
 
-### Educational and Research Purpose
+## Educational and Research Purpose
 
-This open-source project has been developed and modified for educational purposes, research, information sharing, and programming education.
+This open-source project has been created and modified for software development, education, research, information sharing, and programming education.
 
-Whether and how to use the application under these purposes and conditions is entirely the user's choice.
+Whether and how to use the application is entirely the user's choice.
 
-### Disclaimer and Responsible Use
+## Important Notice and Disclaimer
 
 Users are responsible for their own actions and the way they choose to use this application.
 
