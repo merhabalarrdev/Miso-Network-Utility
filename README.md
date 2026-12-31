@@ -14,6 +14,21 @@ Miso는 Windows에서 프록시 프로필을 관리하고, DNS 연결 상태를 
 
 Miso를 사용해 주셔서 감사합니다. 앞으로도 예쁘고 편리한 프로그램으로 발전시켜 나가겠습니다. 🌸
 
+> [!IMPORTANT]
+> ### ⚠️ 중요 안내 · IMPORTANT NOTICE · ÖNEMLİ UYARI
+>
+> **한국어**
+>
+> 이 프로젝트는 오픈 소스 소프트웨어 개발, 교육, 연구, 정보 공유 및 프로그래밍 학습을 목적으로 제작 및 수정되었습니다. 프로그램을 사용할지 여부와 사용 방식은 전적으로 사용자의 선택입니다. 사용자는 거주 지역의 법률, 네트워크 정책 및 관련 서비스 약관을 준수해야 합니다. 프로그램 사용으로 발생하는 행위에 대한 책임은 사용자에게 있습니다.
+>
+> **Türkçe**
+>
+> Bu açık kaynak proje; yazılım geliştirme, eğitim, araştırma, bilgi paylaşımı ve kodlama öğrenimi amacıyla hazırlanmış ve düzenlenmiştir. Uygulamayı kullanmak veya kullanmamak, kullanım biçimini belirlemek tamamen kullanıcının tercihidir. Kullanıcı, bulunduğu yerdeki yasalara, ağ politikalarına ve ilgili hizmet koşullarına uymakla sorumludur. Uygulamanın kullanımından doğan eylemler kullanıcının sorumluluğundadır.
+>
+> **English**
+>
+> This open-source project has been created and modified for software development, education, research, information sharing, and programming education. Whether and how to use the application is entirely the user's choice. Users are responsible for complying with applicable laws, network policies, and relevant service terms. Users are responsible for their own actions when using the application.
+
 ## 주요 기능
 
 - 프록시 프로필 관리
@@ -54,9 +69,7 @@ Miso는 실행 시 GitHub Releases에 공개된 최신 버전을 확인합니다
 
 **[모든 릴리스 보기](https://github.com/merhabalarrdev/Miso-Network-Utility/releases)**
 
-## ⚠️ 중요 안내 및 보안
-
-Miso를 사용하기 전에 다음 내용을 확인해 주세요.
+## 보안 및 사용 안내
 
 ### 보안 및 백신 프로그램
 
@@ -68,41 +81,31 @@ Miso는 파일 무결성 및 업데이트 검증을 고려하여 개발되었습
 
 Miso의 프록시 및 네트워크 관련 기능은 인터넷 연결에 영향을 줄 수 있습니다.
 
-네트워크 설정을 변경하기 전에 현재 설정을 확인하고, 복구 모드를 사용할 때는 어떤 ayarların sıfırlanacağını dikkatlice inceleyin.
+네트워크 설정을 변경하기 전에 현재 설정을 확인하고, 복구 모드를 사용할 때는 초기화되는 항목을 주의 깊게 확인하세요.
 
 ### 개인정보 보호
 
-Miso를 kullanırken ağ bağlantıları ve uygulama işlevleri tarafından işlenen bilgileri göz önünde bulundurun.
+Miso를 사용할 때는 네트워크 연결과 애플리케이션 기능을 통해 처리되는 정보를 고려하세요.
 
-Kişisel verilerin ve ağ bilgilerinin işlenmesi konusunda ilgili mevzuata ve hizmet koşullarına uyun.
+개인정보 및 네트워크 정보의 처리와 관련하여 해당 지역의 법률과 서비스 약관을 준수해야 합니다.
 
-### Güncellemeler
+### 업데이트
 
-Yalnızca resmi GitHub deposunda yayımlanan sürümleri kullanın.
+공식 GitHub 저장소에서 배포되는 버전만 사용하세요.
 
-İndirdiğiniz dosyaların bütünlüğünü ve yayın kaynağını doğrulamadan çalıştırmayın.
+다운로드한 파일은 출처와 무결성을 확인한 후 실행하세요.
 
-### Uygulamayı kaldırma
+### 프로그램 제거
 
-Uygulamayı kaldırırken Miso'nun kendi kaldırma aracını kullanın.
+프로그램을 제거할 때는 Miso에서 제공하는 제거 프로그램을 사용하세요.
 
-Miso tarafından yönetilen ayarların temizlendiğini ve ağ yapılandırmanızın beklediğiniz durumda olduğunu kontrol edin.
+제거 후 Miso가 관리하던 설정이 정리되었는지, 네트워크 구성이 예상한 상태인지 확인하세요.
 
-### Eğitim ve Araştırma Amacı
+### 책임 및 사용 조건
 
-Bu proje, açık kaynak kodlarının incelenmesi, bilgi paylaşımı, araştırma ve kodlama eğitimi amaçlarıyla hazırlanmış ve düzenlenmiştir.
+프로그램은 **있는 그대로(AS IS)** 제공되며, 중단 없는 작동이나 특정 결과 또는 모든 환경과의 호환성을 보장하지 않습니다.
 
-Uygulamayı bu amaçlar ve koşullar altında kullanmak veya kullanmamak tamamen kullanıcının kendi tercihidir.
-
-### Sorumluluk ve Kullanım Koşulları
-
-Miso'nun kullanımından doğan eylemler ve kullanıcının kullanım biçimi kullanıcının sorumluluğundadır.
-
-Kullanıcı, bulunduğu ülkede geçerli kanunlara, hizmet koşullarına ve ağ politikalarına uymakla yükümlüdür.
-
-Yazılım **olduğu gibi (AS IS)** sunulur. Kesintisiz çalışma, belirli bir sonuç veya her ortamla uyumluluk garantisi verilmez.
-
-Yürürlükteki hukukun izin verdiği ölçüde geliştiriciler, uygulamanın kullanımından veya kullanılamamasından doğabilecek zararlardan sorumlu tutulamaz. Bu açıklama, kanunen hariç tutulamayacak hak ve sorumlulukları ortadan kaldırmaz.
+관련 법률이 허용하는 범위에서 개발자는 프로그램의 사용 또는 사용 불가로 인해 발생하는 손실과 문제에 대해 책임을 지지 않습니다. 단, 법률상 배제할 수 없는 권리와 책임은 이 안내의 적용을 받지 않습니다.
 
 ---
 
@@ -163,35 +166,27 @@ Yeni bir sürüm bulunduğunda sürüm bilgileri ve değişiklik notları göste
 
 **[Tüm sürümleri görüntüle](https://github.com/merhabalarrdev/Miso-Network-Utility/releases)**
 
-## ⚠️ Önemli Uyarılar ve Güvenlik Bilgilendirmesi
+### Önemli Uyarılar ve Güvenlik Bilgilendirmesi
 
-Miso'yu kullanmadan önce aşağıdaki bilgileri dikkatlice okuyun.
-
-### Güvenlik ve Antivirüs
+**Güvenlik ve Antivirüs**
 
 Miso, dosya bütünlüğü ve güncelleme doğrulaması dikkate alınarak geliştirilmiştir. Ancak hiçbir yazılım tüm güvenlik tehditlerine karşı mutlak koruma garantisi veremez.
 
 Antivirüs programınız bir uyarı gösterirse dosyanın kaynağını ve bütünlüğünü kontrol edin. Uyarıyı görmezden gelmeyin veya antivirüs programınızı devre dışı bırakmayın.
 
-### Ağ Ayarları
+**Ağ Ayarları**
 
 Miso'nun proxy ve ağ özellikleri internet bağlantınızı etkileyebilir.
 
 Ağ ayarlarını değiştirmeden önce mevcut yapılandırmanızı kontrol edin. Onarım Modu'nu kullanırken hangi ayarların sıfırlanacağını dikkatlice inceleyin.
 
-### Gizlilik
+**Gizlilik**
 
 Miso kullanılırken ağ bağlantıları ve uygulama işlevleri kapsamında işlenen bilgileri göz önünde bulundurun.
 
 Kişisel verilerin ve ağ bilgilerinin işlenmesi konusunda yürürlükteki mevzuata ve ilgili hizmet koşullarına uyun.
 
-### Güncellemeler
-
-Yalnızca resmi GitHub deposunda yayımlanan sürümleri kullanın.
-
-İndirdiğiniz dosyaların kaynağını ve bütünlüğünü doğrulamadan çalıştırmayın.
-
-### Uygulamayı Kaldırma
+**Uygulamayı Kaldırma**
 
 Uygulamayı kaldırırken Miso'nun kendi kaldırma aracını kullanın.
 
@@ -199,7 +194,7 @@ Kaldırma işleminden sonra Miso tarafından yönetilen ayarların temizlendiği
 
 ### Eğitim ve Araştırma Amacı
 
-Bu uygulama; eğitim, araştırma, bilgi paylaşımı ve kodlama eğitimi amaçları doğrultusunda hazırlanmış ve düzenlenmiştir.
+Bu uygulama; açık kaynak kodlarının incelenmesi, bilgi paylaşımı, araştırma ve kodlama eğitimi amaçları doğrultusunda hazırlanmış ve düzenlenmiştir.
 
 Uygulamayı bu amaçlar ve koşullar altında kullanmak veya kullanmamak tamamen kullanıcının kendi tercihidir.
 
@@ -276,35 +271,27 @@ When a newer version is found, the application displays the version details and 
 
 **[Browse all releases](https://github.com/merhabalarrdev/Miso-Network-Utility/releases)**
 
-## ⚠️ Important Notices and Security Information
+### Important Notices and Security Information
 
-Please read the following information before using Miso.
-
-### Security and Antivirus
+**Security and Antivirus**
 
 Miso is developed with file integrity and update verification in mind. However, no software can guarantee complete protection against all security threats.
 
 If your antivirus software displays a warning, check the file's source and integrity. Do not ignore the warning or disable your antivirus software.
 
-### Network Settings
+**Network Settings**
 
 Miso's proxy and network features may affect your internet connection.
 
 Review your current configuration before making changes. Before using Repair Mode, carefully check which settings will be reset.
 
-### Privacy
+**Privacy**
 
 Please consider the information processed through network connections and application functionality when using Miso.
 
 Follow applicable privacy laws and the terms of relevant services when handling personal or network information.
 
-### Updates
-
-Only use releases published through the official GitHub repository.
-
-Do not run downloaded files before verifying their source and integrity.
-
-### Uninstallation
+**Uninstallation**
 
 Use Miso's own uninstaller when removing the application.
 
@@ -312,9 +299,9 @@ After uninstallation, check that settings managed by Miso have been cleaned up a
 
 ### Educational and Research Purpose
 
-This project has been developed and modified for educational purposes, research, information sharing, and programming education.
+This open-source project has been developed and modified for educational purposes, research, information sharing, and programming education.
 
-Whether to use the application under these purposes and conditions is entirely the user's choice.
+Whether and how to use the application under these purposes and conditions is entirely the user's choice.
 
 ### Disclaimer and Responsible Use
 
