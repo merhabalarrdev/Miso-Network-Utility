@@ -17,7 +17,7 @@ Miso를 사용해 주셔서 감사합니다. 앞으로도 예쁘고 편리한 �
 > [!IMPORTANT]
 > ### ⚠️ 중요 안내 및 사용 책임
 >
-> 이 공개 소스 프로젝트는 소프트웨어 개발, 교육, 연구, 정보 공유 및 프로그래밍 학습을 목적으로 제작하고 수정했습니다.
+> 이 프로젝트는 소프트웨어 개발, 교육, 연구, 정보 공유 및 프로그래밍 학습을 목적으로 제작하고 수정했습니다.
 >
 > 프로그램의 사용 여부와 사용 방식은 전적으로 사용자의 선택입니다.
 >
@@ -200,7 +200,7 @@ Kaldırma işleminden sonra Miso tarafından yönetilen ayarların temizlendiği
 
 ## Eğitim ve Araştırma Amacı
 
-Bu açık kaynak proje; yazılım geliştirme, eğitim, araştırma, bilgi paylaşımı ve kodlama öğrenimi amacıyla hazırlanmış ve düzenlenmiştir.
+Bu proje; yazılım geliştirme, eğitim, araştırma, bilgi paylaşımı ve kodlama öğrenimi amacıyla hazırlanmış ve düzenlenmiştir.
 
 Uygulamayı kullanmak veya kullanmamak, kullanım biçimini belirlemek tamamen kullanıcının kendi tercihidir.
 
@@ -311,7 +311,7 @@ After uninstallation, check that settings managed by Miso have been cleaned up a
 
 ## Educational and Research Purpose
 
-This open-source project has been created and modified for software development, education, research, information sharing, and programming education.
+This project has been created and modified for software development, education, research, information sharing, and programming education.
 
 Whether and how to use the application is entirely the user's choice.
 
