@@ -1,4 +1,3 @@
-
 # Miso Network Utility
 
 안녕하세요! 저는 한국을 정말 좋아합니다. 🇰🇷
@@ -49,23 +48,61 @@ Miso는 실행 시 GitHub Releases에 공개된 최신 버전을 확인합니다
 
 새 버전이 발견되면 변경 사항과 버전 정보를 표시하고, 사용자가 직접 업데이트 여부를 선택할 수 있습니다.
 
-업데이트 파일은 검증 절차를 거친 후 사용자의 동의에 따라 처리됩니다.
+업데이트 파일은 제공되는 검증 절차를 거친 후 사용자의 동의에 따라 처리됩니다.
 
 **[최신 버전 다운로드](https://github.com/merhabalarrdev/Miso-Network-Utility/releases/latest)**
 
 **[모든 릴리스 보기](https://github.com/merhabalarrdev/Miso-Network-Utility/releases)**
 
-## 이용 및 책임 안내
+## ⚠️ 중요 안내 및 보안
 
-Miso는 특정 사용 방식의 합법성을 보장하거나 불법적인 활동을 허용하지 않습니다.
+Miso를 사용하기 전에 다음 내용을 확인해 주세요.
 
-사용자는 해당 지역의 법률, 서비스 약관 및 네트워크 정책을 직접 확인하고 준수해야 합니다.
+### 보안 및 백신 프로그램
 
-프로그램은 **있는 그대로(AS IS)** 제공되며, 중단 없는 작동이나 특정 결과를 보장하지 않습니다.
+Miso는 파일 무결성 및 업데이트 검증을 고려하여 개발되었습니다. 그러나 모든 보안 위협을 완벽하게 차단한다고 보장할 수는 없습니다.
 
-관련 법률이 허용하는 범위에서 개발자는 프로그램의 사용 또는 사용 불가로 인해 발생한 손실, 데이터 손상 및 서비스 중단에 대해 책임을 지지 않습니다.
+백신 프로그램에서 경고가 표시되면 해당 파일의 출처와 무결성을 확인하세요. 경고를 무시하거나 백신 프로그램을 비활성화하지 마세요.
 
-이 안내는 법률상 배제할 수 없는 권리나 책임을 제한하지 않습니다.
+### 네트워크 설정
+
+Miso의 프록시 및 네트워크 관련 기능은 인터넷 연결에 영향을 줄 수 있습니다.
+
+네트워크 설정을 변경하기 전에 현재 설정을 확인하고, 복구 모드를 사용할 때는 어떤 ayarların sıfırlanacağını dikkatlice inceleyin.
+
+### 개인정보 보호
+
+Miso를 kullanırken ağ bağlantıları ve uygulama işlevleri tarafından işlenen bilgileri göz önünde bulundurun.
+
+Kişisel verilerin ve ağ bilgilerinin işlenmesi konusunda ilgili mevzuata ve hizmet koşullarına uyun.
+
+### Güncellemeler
+
+Yalnızca resmi GitHub deposunda yayımlanan sürümleri kullanın.
+
+İndirdiğiniz dosyaların bütünlüğünü ve yayın kaynağını doğrulamadan çalıştırmayın.
+
+### Uygulamayı kaldırma
+
+Uygulamayı kaldırırken Miso'nun kendi kaldırma aracını kullanın.
+
+Miso tarafından yönetilen ayarların temizlendiğini ve ağ yapılandırmanızın beklediğiniz durumda olduğunu kontrol edin.
+
+### Eğitim ve Araştırma Amacı
+
+Bu proje, açık kaynak kodlarının incelenmesi, bilgi paylaşımı, araştırma ve kodlama eğitimi amaçlarıyla hazırlanmış ve düzenlenmiştir.
+
+Uygulamayı bu amaçlar ve koşullar altında kullanmak veya kullanmamak tamamen kullanıcının kendi tercihidir.
+
+### Sorumluluk ve Kullanım Koşulları
+
+Miso'nun kullanımından doğan eylemler ve kullanıcının kullanım biçimi kullanıcının sorumluluğundadır.
+
+Kullanıcı, bulunduğu ülkede geçerli kanunlara, hizmet koşullarına ve ağ politikalarına uymakla yükümlüdür.
+
+Yazılım **olduğu gibi (AS IS)** sunulur. Kesintisiz çalışma, belirli bir sonuç veya her ortamla uyumluluk garantisi verilmez.
+
+Yürürlükteki hukukun izin verdiği ölçüde geliştiriciler, uygulamanın kullanımından veya kullanılamamasından doğabilecek zararlardan sorumlu tutulamaz. Bu açıklama, kanunen hariç tutulamayacak hak ve sorumlulukları ortadan kaldırmaz.
 
 ---
 
@@ -126,17 +163,57 @@ Yeni bir sürüm bulunduğunda sürüm bilgileri ve değişiklik notları göste
 
 **[Tüm sürümleri görüntüle](https://github.com/merhabalarrdev/Miso-Network-Utility/releases)**
 
+## ⚠️ Önemli Uyarılar ve Güvenlik Bilgilendirmesi
+
+Miso'yu kullanmadan önce aşağıdaki bilgileri dikkatlice okuyun.
+
+### Güvenlik ve Antivirüs
+
+Miso, dosya bütünlüğü ve güncelleme doğrulaması dikkate alınarak geliştirilmiştir. Ancak hiçbir yazılım tüm güvenlik tehditlerine karşı mutlak koruma garantisi veremez.
+
+Antivirüs programınız bir uyarı gösterirse dosyanın kaynağını ve bütünlüğünü kontrol edin. Uyarıyı görmezden gelmeyin veya antivirüs programınızı devre dışı bırakmayın.
+
+### Ağ Ayarları
+
+Miso'nun proxy ve ağ özellikleri internet bağlantınızı etkileyebilir.
+
+Ağ ayarlarını değiştirmeden önce mevcut yapılandırmanızı kontrol edin. Onarım Modu'nu kullanırken hangi ayarların sıfırlanacağını dikkatlice inceleyin.
+
+### Gizlilik
+
+Miso kullanılırken ağ bağlantıları ve uygulama işlevleri kapsamında işlenen bilgileri göz önünde bulundurun.
+
+Kişisel verilerin ve ağ bilgilerinin işlenmesi konusunda yürürlükteki mevzuata ve ilgili hizmet koşullarına uyun.
+
+### Güncellemeler
+
+Yalnızca resmi GitHub deposunda yayımlanan sürümleri kullanın.
+
+İndirdiğiniz dosyaların kaynağını ve bütünlüğünü doğrulamadan çalıştırmayın.
+
+### Uygulamayı Kaldırma
+
+Uygulamayı kaldırırken Miso'nun kendi kaldırma aracını kullanın.
+
+Kaldırma işleminden sonra Miso tarafından yönetilen ayarların temizlendiğini ve ağ yapılandırmanızın beklediğiniz durumda olduğunu kontrol edin.
+
+### Eğitim ve Araştırma Amacı
+
+Bu uygulama; eğitim, araştırma, bilgi paylaşımı ve kodlama eğitimi amaçları doğrultusunda hazırlanmış ve düzenlenmiştir.
+
+Uygulamayı bu amaçlar ve koşullar altında kullanmak veya kullanmamak tamamen kullanıcının kendi tercihidir.
+
 ### Sorumluluk ve Kullanım Koşulları
 
-Miso, herhangi bir yasa dışı faaliyete izin vermez veya böyle bir faaliyetin hukuka uygun olduğunu göstermez.
+Bu uygulamanın kullanımından doğan eylemlerden ve uygulamanın kullanım biçiminden kullanıcı sorumludur.
 
-Kullanıcı, uygulamayı kullanmadan önce bulunduğu yerde geçerli mevzuata, hizmet koşullarına ve ağ politikalarına uymaktan kendisi sorumludur.
+Kullanıcı, bulunduğu ülkede geçerli kanunlara, hizmet koşullarına ve ağ politikalarına uymakla yükümlüdür.
 
-Yazılım **olduğu gibi (AS IS)** sunulur; kesintisiz çalışma, belirli bir sonuç veya her ortamla uyumluluk garantisi verilmez.
+Yazılım **olduğu gibi (AS IS)** sunulur. Kesintisiz çalışma, belirli bir sonuç veya her ortamla uyumluluk garantisi verilmez.
 
-Yürürlükteki hukukun izin verdiği en geniş ölçüde geliştiriciler; uygulamanın kullanımından, kullanılamamasından veya oluşabilecek veri kaybı ve kesintilerden doğan zararlardan sorumlu tutulamaz.
+Yürürlükteki hukukun izin verdiği ölçüde geliştiriciler, uygulamanın kullanımından veya kullanılamamasından doğabilecek zararlardan sorumlu tutulamaz.
 
-Bu metin, yasalar gereği hariç tutulamayacak hak ve sorumlulukları ortadan kaldırmaz.
+Bu açıklama, kanunen hariç tutulamayacak hak ve sorumlulukları ortadan kaldırmaz.
 
 </details>
 
@@ -199,15 +276,55 @@ When a newer version is found, the application displays the version details and 
 
 **[Browse all releases](https://github.com/merhabalarrdev/Miso-Network-Utility/releases)**
 
+## ⚠️ Important Notices and Security Information
+
+Please read the following information before using Miso.
+
+### Security and Antivirus
+
+Miso is developed with file integrity and update verification in mind. However, no software can guarantee complete protection against all security threats.
+
+If your antivirus software displays a warning, check the file's source and integrity. Do not ignore the warning or disable your antivirus software.
+
+### Network Settings
+
+Miso's proxy and network features may affect your internet connection.
+
+Review your current configuration before making changes. Before using Repair Mode, carefully check which settings will be reset.
+
+### Privacy
+
+Please consider the information processed through network connections and application functionality when using Miso.
+
+Follow applicable privacy laws and the terms of relevant services when handling personal or network information.
+
+### Updates
+
+Only use releases published through the official GitHub repository.
+
+Do not run downloaded files before verifying their source and integrity.
+
+### Uninstallation
+
+Use Miso's own uninstaller when removing the application.
+
+After uninstallation, check that settings managed by Miso have been cleaned up and that your network configuration is in the expected state.
+
+### Educational and Research Purpose
+
+This project has been developed and modified for educational purposes, research, information sharing, and programming education.
+
+Whether to use the application under these purposes and conditions is entirely the user's choice.
+
 ### Disclaimer and Responsible Use
 
-Miso does not grant permission to engage in unlawful activity or establish that any particular use is lawful.
+Users are responsible for their own actions and the way they choose to use this application.
 
-Users are responsible for checking and following the laws, service terms, and network policies that apply where they use the software.
+Users must comply with applicable laws, service terms, and network policies in their respective locations.
 
 The software is provided **"AS IS"**, without guarantees of uninterrupted operation, a particular result, or compatibility with every environment.
 
-To the fullest extent permitted by applicable law, the developers are not liable for losses, data damage, or service interruptions arising from the use or inability to use the application.
+To the fullest extent permitted by applicable law, the developers are not liable for damages arising from the use or inability to use the application.
 
 Nothing in this notice excludes rights or liabilities that cannot legally be excluded.
 
